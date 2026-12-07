@@ -263,8 +263,6 @@ def level_1():
         return grand
 
 
-if __name__ == "__main__":    
+if __name__ == "__main__":
+    
     level_1()
-
-
-
